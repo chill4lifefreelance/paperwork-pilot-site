@@ -1,0 +1,90 @@
+:root {
+  color-scheme: light dark;
+  --paper: #f4f0e7;
+  --ink: #252a28;
+  --muted: #5c6560;
+  --teal: #1f5d58;
+  --line: #ddd4c4;
+  --card: #fbf8f3;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1c211f;
+    --ink: #ede8dc;
+    --muted: #b7c0ba;
+    --teal: #73bfb3;
+    --line: #343c38;
+    --card: #262c29;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+a {
+  color: var(--teal);
+}
+
+header, main, footer {
+  width: min(40rem, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+header {
+  padding: 1.5rem 0 0.5rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  font-family: system-ui, sans-serif;
+  font-size: 0.95rem;
+}
+
+h1 {
+  font-weight: 500;
+  font-size: 2.2rem;
+  line-height: 1.15;
+  margin: 1rem 0 0.5rem;
+}
+
+h2 {
+  font-weight: 500;
+  font-size: 1.35rem;
+  margin: 2rem 0 0.5rem;
+}
+
+p, li {
+  font-family: system-ui, sans-serif;
+}
+
+.lede {
+  font-size: 1.15rem;
+  color: var(--muted);
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+  margin: 1rem 0;
+}
+
+footer {
+  padding: 2rem 0 3rem;
+  color: var(--muted);
+  font-family: system-ui, sans-serif;
+  font-size: 0.9rem;
+}
